@@ -1,14 +1,15 @@
 :root {
   --bg: #f3f0e6;
-  --bg-warm: #ebe6d8;
-  --surface: #fbf9f3;
-  --surface-2: #e6e0cf;
+  --bg-warm: #eae4d3;
+  --surface: #fffdf9;
+  --surface-2: #ebe5d5;
   --ink: #151a22;
   --olive: #465048;
   --terracotta: #bd916f;
   --sand: #c0b283;
-  --muted: #555b56;
-  --border: rgba(21, 26, 34, 0.14);
+  --muted: #525852;
+  --border: #d4ccb8;
+  --border-strong: rgba(21, 26, 34, 0.22);
 }
 
 *,
@@ -40,7 +41,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(243, 240, 230, 0.9);
+  background: rgba(243, 240, 230, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -71,7 +72,7 @@ body {
   height: 10px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 3px rgba(189, 145, 111, 0.25);
+  box-shadow: 0 0 0 3px rgba(189, 145, 111, 0.28);
 }
 
 .nav-links {
@@ -92,19 +93,21 @@ body {
 
 .nav-links a:hover {
   color: var(--ink);
-  background: rgba(70, 80, 72, 0.12);
+  background: rgba(70, 80, 72, 0.14);
 }
 
 /* Hero — Panel Gelap #151A22 dengan Aksen #BD916F & #C0B283 */
 .hero {
   margin-top: 32px;
-  margin-bottom: 16px;
-  padding: 52px 40px;
+  margin-bottom: 20px;
+  padding: 54px 42px;
   border-radius: 24px;
-  background: linear-gradient(135deg, var(--ink) 0%, #1e2524 65%, #2b261d 100%);
+  background:
+    radial-gradient(circle at top left, rgba(189, 145, 111, 0.16), transparent 48%),
+    linear-gradient(135deg, var(--ink) 0%, #1c2221 62%, #2a241b 100%);
   color: var(--bg);
-  border: 1px solid rgba(192, 178, 131, 0.28);
-  box-shadow: 0 20px 45px rgba(21, 26, 34, 0.14);
+  border: 1px solid rgba(192, 178, 131, 0.34);
+  box-shadow: 0 22px 48px rgba(21, 26, 34, 0.16);
 }
 
 .hero-badge {
@@ -112,8 +115,8 @@ body {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--sand);
-  background: rgba(192, 178, 131, 0.14);
-  border: 1px solid rgba(192, 178, 131, 0.35);
+  background: rgba(192, 178, 131, 0.15);
+  border: 1px solid rgba(192, 178, 131, 0.38);
   padding: 5px 14px;
   border-radius: 999px;
   margin-bottom: 18px;
@@ -130,7 +133,7 @@ body {
 
 .hero-sub {
   margin: 0 0 28px;
-  color: #d6d1c4;
+  color: #dcd7c9;
   font-size: 1.05rem;
   max-width: 680px;
 }
@@ -173,7 +176,7 @@ body {
 .btn-ghost {
   background: rgba(243, 240, 230, 0.08);
   color: var(--bg);
-  border: 1px solid rgba(243, 240, 230, 0.22);
+  border: 1px solid rgba(243, 240, 230, 0.24);
 }
 
 .btn-ghost:hover {
@@ -186,18 +189,19 @@ body {
 .contact-box .btn-ghost {
   background: var(--surface);
   color: var(--ink);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
 }
 
 .section .btn-ghost:hover,
 .contact-box .btn-ghost:hover {
   border-color: var(--olive);
+  background: rgba(70, 80, 72, 0.08);
   color: var(--olive);
 }
 
 /* Sections */
 .section {
-  padding: 52px 0;
+  padding: 54px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -231,13 +235,13 @@ body {
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px;
 }
 
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px;
 }
 
 .card,
@@ -245,17 +249,18 @@ body {
 .timeline-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-top: 3px solid var(--sand);
+  border-top: 3px solid var(--terracotta);
   border-radius: 16px;
-  padding: 22px;
+  padding: 24px;
+  box-shadow: 0 2px 6px rgba(21, 26, 34, 0.04);
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .card:hover,
 .project-card:hover {
-  border-color: var(--terracotta);
-  border-top-color: var(--terracotta);
-  box-shadow: 0 10px 24px rgba(21, 26, 34, 0.08);
+  border-color: var(--olive);
+  border-top-color: var(--olive);
+  box-shadow: 0 12px 26px rgba(21, 26, 34, 0.09);
   transform: translateY(-2px);
 }
 
@@ -286,7 +291,7 @@ body {
 .filter-chip {
   padding: 7px 16px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   background: var(--surface);
   color: var(--olive);
   font-weight: 700;
@@ -296,7 +301,7 @@ body {
 }
 
 .filter-chip:hover {
-  border-color: var(--olive);
+  border-color: var(--terracotta);
   color: var(--ink);
 }
 
@@ -338,13 +343,13 @@ body {
   font-weight: 700;
   padding: 3px 10px;
   border-radius: 999px;
-  background: rgba(70, 80, 72, 0.14);
+  background: rgba(70, 80, 72, 0.16);
   color: var(--olive);
 }
 
 .status-pill.progress {
-  background: rgba(189, 145, 111, 0.2);
-  color: #7c5436;
+  background: rgba(189, 145, 111, 0.24);
+  color: #6f482b;
 }
 
 .tech-list {
