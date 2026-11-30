@@ -1,1 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nur Hazirah Fatini · Data Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>hazirah.data</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#journey">Timeline</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
+  <main id="top" class="container">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-badge">BSc Computer Science (Data Engineering) · UTM</div>
+      <h1>Building reliable data pipelines &amp; turning raw data into clear decisions.</h1>
+      <p class="hero-sub">
+        Hi, I'm <strong>Nur Hazirah Fatini</strong> — an aspiring Data Engineer focused on data ingestion,
+        transformation, data quality, and analytics-ready systems.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+        <a href="https://www.linkedin.com/in/hazirah-fatini-635b99445/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- ABOUT / ENGINEERING MINDSET -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <span class="eyebrow">01 · Engineering Mindset</span>
+        <h2>How I Approach Data Systems</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>End-to-End Lifecycle</h3>
+          <p>Designing workflows with clear boundaries across ingestion, storage, transformation, validation, and serving.</p>
+        </article>
+        <article class="card">
+          <h3>Data Quality &amp; Drift</h3>
+          <p>Checking upstream assumptions, schema consistency, and signal drift before downstream analytics rely on outputs.</p>
+        </article>
+        <article class="card">
+          <h3>Reproducible Delivery</h3>
+          <p>Documenting architecture trade-offs, version-controlling pipelines on GitHub, and structuring clear technical reports.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <span class="eyebrow">02 · Featured Work</span>
+        <h2>Projects &amp; Case Studies</h2>
+        <p class="section-desc">Filter by focus area. More end-to-end ETL/ELT and SQL projects will be added continuously.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-chip active" data-cat="ALL">All</button>
+        <button type="button" class="filter-chip" data-cat="PIPELINE">Data Engineering</button>
+        <button type="button" class="filter-chip" data-cat="ANALYTICS">Analytics &amp; Consulting</button>
+        <button type="button" class="filter-chip" data-cat="CASE">Case Study</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="PIPELINE CASE">
+          <div class="project-top">
+            <span class="tag">Lifecycle &amp; Drift Analysis</span>
+            <span class="status-pill">Completed</span>
+          </div>
+          <h3>Google Flu Trends — Signal Transformation &amp; Drift Case Study</h3>
+          <p>
+            Analysed large-scale search query filtering, regression signal estimation, serving outputs, and the 2013
+            model drift failure to extract practical data quality guardrails.
+          </p>
+          <div class="tech-list">
+            <span>Data Lifecycle</span>
+            <span>Signal Validation</span>
+            <span>Drift Monitoring</span>
+            <span>GitHub</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment2" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ANALYTICS">
+          <div class="project-top">
+            <span class="tag">Solution Architecture</span>
+            <span class="status-pill progress">In Progress</span>
+          </div>
+          <h3>Retail360 — End-to-End Analytics &amp; Data Pipeline Proposal</h3>
+          <p>
+            Scoping retail data requirements, phased ingestion-to-BI architecture, and milestone dependencies for
+            decision-oriented reporting.
+          </p>
+          <div class="tech-list">
+            <span>Requirement Framing</span>
+            <span>Data Modeling</span>
+            <span>Delivery Roadmap</span>
+          </div>
+          <div class="project-links">
+            <span class="muted-link">Documentation Coming Soon</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="PIPELINE">
+          <div class="project-top">
+            <span class="tag">Upcoming Build</span>
+            <span class="status-pill progress">Planned</span>
+          </div>
+          <h3>Automated ETL Pipeline &amp; Warehouse Project</h3>
+          <p>
+            Placeholder slot for your next hands-on Python + SQL pipeline project (data cleaning, automated scheduling,
+            and clean analytical tables).
+          </p>
+          <div class="tech-list">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>ETL / ELT</span>
+          </div>
+          <div class="project-links">
+            <span class="muted-link">Next Build Slot</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <span class="eyebrow">03 · Toolkit</span>
+        <h2>Core Skills &amp; Stack</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Data &amp; Programming</h3>
+          <div class="tech-list">
+            <span>SQL</span>
+            <span>Python</span>
+            <span>Data Cleaning &amp; Transformation</span>
+            <span>Data Modeling Basics</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Engineering Practices</h3>
+          <div class="tech-list">
+            <span>Git &amp; GitHub</span>
+            <span>GitHub Projects &amp; Docs</span>
+            <span>Data Quality &amp; Governance</span>
+            <span>Technical Writing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & TIMELINE -->
+    <section id="journey" class="section">
+      <div class="section-head">
+        <span class="eyebrow">04 · Background</span>
+        <h2>Education &amp; Milestones</h2>
+      </div>
+      <div class="timeline-card">
+        <div class="timeline-meta">Universiti Teknologi Malaysia (UTM) · Faculty of Computing</div>
+        <h3>Bachelor of Computer Science (Data Engineering)</h3>
+        <p>
+          Building strong foundations in database systems, data engineering ecosystems, software engineering practices,
+          and analytical problem solving.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-box">
+      <span class="eyebrow">05 · Connect</span>
+      <h2>Open to Data Engineering Internships &amp; Collaborations</h2>
+      <p>Feel free to explore my repositories or connect with me on LinkedIn.</p>
+      <div class="hero-actions center">
+        <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/hazirah-fatini-635b99445/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© Nur Hazirah Fatini · Data Engineering Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.project-card');
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const cat = chip.dataset.cat;
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+
+        cards.forEach((card) => {
+          const tags = (card.dataset.category || '').toUpperCase();
+          card.style.display = cat === 'ALL' || tags.includes(cat) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
